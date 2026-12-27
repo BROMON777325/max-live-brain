@@ -9,33 +9,26 @@ from pathlib import Path
 
 PHT = timezone(timedelta(hours=8))  # Asia/Manila
 
-FEEDS = {
-    "ph_news": (
+FEEDS = [
+    (
+        "PH NEWS",
+        "PH Top News",
         "https://news.google.com/rss?hl=en-PH&gl=PH&ceid=PH:en",
-        6,
-    ),
-    "world_news": (
-        "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-PH&gl=PH&ceid=PH:en",
-        6,
-    ),
-    "ph_economy_watch": (
-        "https://news.google.com/rss/search?q=(Philippines+peso+OR+fuel+OR+poultry+OR+chicken+OR+PAGASA)+when:2d&hl=en-PH&gl=PH&ceid=PH:en",
         5,
     ),
-}
-
-STATIC_NOTES = {
-    "ai_model_notes": [
-        "Prefer active Groq/OpenRouter models; iwasan ang retired model IDs.",
-        "Panatilihing maikli ang injected search context para tipid sa free-tier TPM.",
-    ],
-    "app_announcements": [
-        "Standard Buyer Edition OTA feed active."
-    ],
-    "deprecated_models": [
-        "groq/compound"
-    ],
-}
+    (
+        "WORLD NEWS",
+        "World Top News",
+        "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-PH&gl=PH&ceid=PH:en",
+        5,
+    ),
+    (
+        "PH WATCH",
+        "PH Economy, Fuel, Agri & Weather",
+        "https://news.google.com/rss/search?q=(Philippines+peso+OR+fuel+OR+poultry+OR+chicken+OR+PAGASA)+when:2d&hl=en-PH&gl=PH&ceid=PH:en",
+        4,
+    ),
+]
 
 
 def clean_text(raw: str) -> str:
@@ -44,19 +37,20 @@ def clean_text(raw: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def format_pub_date(raw_date: str) -> str:
+def format_pub_tag(raw_date: str) -> str:
     if not raw_date:
         return ""
     try:
         dt = email.utils.parsedate_to_datetime(raw_date)
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
-        return dt.astimezone(PHT).strftime("%Y-%m-%d %I:%M %p PHT")
+        dt_pht = dt.astimezone(PHT)
+        return f"{dt_pht.strftime('%b')} {dt_pht.day}"
     except Exception:
-        return clean_text(raw_date)
+        return ""
 
 
-def fetch_rss(url: str, limit: int) -> list[dict]:
+def fetch_rss_summary(url: str, limit: int, max_chars: int = 650) -> str:
     req = urllib.request.Request(
         url,
         headers={"User-Agent": "Mozilla/5.0 (compatible; MaxLiveBrainBot/1.0)"},
@@ -65,7 +59,7 @@ def fetch_rss(url: str, limit: int) -> list[dict]:
         xml_bytes = resp.read()
 
     root = ET.fromstring(xml_bytes)
-    items = []
+    parts = []
     seen = set()
 
     for node in root.findall("./channel/item"):
@@ -73,78 +67,94 @@ def fetch_rss(url: str, limit: int) -> list[dict]:
         if not title or title.lower() in seen:
             continue
         seen.add(title.lower())
-        items.append({
-            "title": title,
-            "published_pht": format_pub_date(node.findtext("pubDate", "")),
-            "link": clean_text(node.findtext("link", "")),
-        })
-        if len(items) >= limit:
+        pub_tag = format_pub_tag(node.findtext("pubDate", ""))
+        entry = f"[{pub_tag}] {title}" if pub_tag else title
+        parts.append(entry)
+        if len(parts) >= limit:
             break
-    return items
 
+    chosen = []
+    current_len = 0
+    for entry in parts:
+        sep = 3 if chosen else 0
+        if current_len + sep + len(entry) <= max_chars:
+            chosen.append(entry)
+            current_len += sep + len(entry)
+        else:
+            break
 
-def build_prompt_digest(updated_str: str, sections: dict) -> str:
-    lines = [
-        f"CURRENT DATE REF (PHT): {updated_str}",
-        "RULE: Always trust device Live PH Clock over any static Last Built-in Stamp.",
-    ]
-    labels = {
-        "ph_news": "PH NEWS",
-        "world_news": "WORLD NEWS",
-        "ph_economy_watch": "PH ECONOMY/WEATHER/AGRI",
-    }
-    for key, label in labels.items():
-        rows = sections.get(key, [])
-        if not rows:
-            continue
-        lines.append(f"\n[{label}]")
-        for row in rows:
-            date_tag = f" ({row['published_pht']})" if row.get("published_pht") else ""
-            lines.append(f"- {row['title']}{date_tag}")
-    return "\n".join(lines)[:2400]
+    if not chosen and parts:
+        return parts[0][: max_chars - 3].rstrip() + "..."
+    return " | ".join(chosen)
 
 
 def main() -> None:
     now_pht = datetime.now(PHT)
-    updated_str = now_pht.strftime("%A, %B %d, %Y %I:%M %p PHT")
+    updated_date = now_pht.strftime("%Y-%m-%d")
+    hour_12 = now_pht.strftime("%I").lstrip("0") or "12"
+    short_date = f"{now_pht.strftime('%b')} {now_pht.day}, {now_pht.year}"
+    short_ts = f"{short_date} {hour_12}:{now_pht.strftime('%M %p')} PHT"
 
     out_path = Path("max_brain_live.json")
-    prev_data = {}
+    prev_by_tag = {}
     if out_path.exists():
         try:
             prev_data = json.loads(out_path.read_text(encoding="utf-8"))
+            if isinstance(prev_data, dict):
+                for item in prev_data.get("latestFeatures", []):
+                    if isinstance(item, dict) and item.get("tag") and item.get("details"):
+                        prev_by_tag[item["tag"]] = str(item["details"])
         except Exception:
-            prev_data = {}
+            prev_by_tag = {}
 
-    sections = {}
-    errors = []
-    for key, (url, limit) in FEEDS.items():
+    latest_features = [
+        {
+            "tag": "Hub 50",
+            "title": "MAX Rider Co-Pilot",
+            "details": "Kita & Gastos tracker, Motor Guard, Templates, Offline PH Hotlines.",
+            "adminOnly": False,
+        }
+    ]
+
+    for tag, title_prefix, url, limit in FEEDS:
         try:
-            sections[key] = fetch_rss(url, limit)
-        except Exception as exc:
-            errors.append(f"{key}: {exc}")
-            sections[key] = prev_data.get(key, [])
+            summary = fetch_rss_summary(url, limit)
+            if not summary:
+                summary = prev_by_tag.get(tag, "Walang bagong headline sa ngayon.")
+        except Exception:
+            summary = prev_by_tag.get(tag, "Temporary RSS fetch error; retry on next sync.")
+
+        latest_features.append({
+            "tag": tag,
+            "title": f"{title_prefix} ({short_date})",
+            "details": summary,
+            "adminOnly": False,
+        })
 
     payload = {
-        "schema_version": "1.0",
-        "last_updated_pht": updated_str,
-        "last_updated_iso": now_pht.isoformat(),
-        "date_rule": "Gamitin laging device Live PH Clock bilang petsa ngayon; fallback lang ito kung offline.",
-        "ph_news": sections["ph_news"],
-        "world_news": sections["world_news"],
-        "ph_economy_watch": sections["ph_economy_watch"],
-        "ai_model_notes": STATIC_NOTES["ai_model_notes"],
-        "app_announcements": STATIC_NOTES["app_announcements"],
-        "deprecated_models": STATIC_NOTES["deprecated_models"],
-        "prompt_digest": build_prompt_digest(updated_str, sections),
-        "sync_errors": errors,
+        "schemaVersion": 1,
+        "brainVersion": "v6.4 (OTA Live Brain)",
+        "updatedDate": updated_date,
+        "recommendedModels": {
+            "groqPrimary": "openai/gpt-oss-20b",
+            "openRouterDefault": "openrouter/free",
+            "note": "Use Slot #7 Groq or Slot #5 OpenRouter for free daily quota.",
+        },
+        "pricingNote": "7-Day Free Trial, P200 Intro Pass, P100 Referral Bonus.",
+        "announcementBuyer": f"Hub 50 MAX Rider Co-Pilot is now live! Live News updated: {short_ts}.",
+        "announcementAdmin": f"Admin 49 Build Active. Live News updated: {short_ts}.",
+        "latestFeatures": latest_features,
+        "upcomingRoadmap": [
+            "Hub 51: Shared Buyer + Admin Upgrade"
+        ],
+        "supportUrl": "https://m.me/digitalstorevalue",
     }
 
     out_path.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    print(f"Updated max_brain_live.json at {updated_str} (errors={len(errors)})")
+    print(f"Updated max_brain_live.json (schemaVersion=1) at {short_ts}")
 
 
 if __name__ == "__main__":
