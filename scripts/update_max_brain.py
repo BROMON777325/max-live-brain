@@ -8,6 +8,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 PHT = timezone(timedelta(hours=8))  # Asia/Manila
+MAX_TITLE_LEN = 180
 
 FEEDS = [
     (
@@ -30,11 +31,37 @@ FEEDS = [
     ),
 ]
 
+NOISE_PATTERNS = re.compile(
+    r"("
+    r"coingecko|coinmarketcap|coinbase|binance|kucoin|bybit|kraken|dexscreener|"
+    r"currency\s+converter|price\s+in\s+philippine\s+peso|exchange\s+rate\s+calculator|"
+    r"\b(dex|btc|eth|sol|usdt|usdc|xrp|doge|bnb)\s+to\s+php\b|"
+    r"\blive\s+(crypto\s+)?chart\b|\bprice\s+prediction\b|"
+    r"-\s*facebook\s*$|\|\s*facebook\s*$"
+    r")",
+    re.IGNORECASE,
+)
+
 
 def clean_text(raw: str) -> str:
     text = html.unescape(raw or "")
     text = re.sub(r"<[^>]+>", " ", text)
+    text = (
+        text.replace("\u2192", "->")
+        .replace("\u279c", "->")
+        .replace("\u25b8", "->")
+        .replace("\u2014", " - ")
+        .replace("\u2013", "-")
+        .replace("\u2018", "'")
+        .replace("\u2019", "'")
+        .replace("\u201c", '"')
+        .replace("\u201d", '"')
+    )
     return re.sub(r"\s+", " ", text).strip()
+
+
+def is_noise_title(title: str) -> bool:
+    return bool(NOISE_PATTERNS.search(title))
 
 
 def format_pub_tag(raw_date: str) -> str:
@@ -64,9 +91,12 @@ def fetch_rss_summary(url: str, limit: int, max_chars: int = 650) -> str:
 
     for node in root.findall("./channel/item"):
         title = clean_text(node.findtext("title", ""))
-        if not title or title.lower() in seen:
+        if not title or len(title) > MAX_TITLE_LEN or is_noise_title(title):
             continue
-        seen.add(title.lower())
+        key = title.lower()
+        if key in seen:
+            continue
+        seen.add(key)
         pub_tag = format_pub_tag(node.findtext("pubDate", ""))
         entry = f"[{pub_tag}] {title}" if pub_tag else title
         parts.append(entry)
@@ -113,7 +143,13 @@ def main() -> None:
             "title": "MAX Rider Co-Pilot",
             "details": "Kita & Gastos tracker, Motor Guard, Templates, Offline PH Hotlines.",
             "adminOnly": False,
-        }
+        },
+        {
+            "tag": "UI Guide",
+            "title": "Personal Memory & OTA Sync Path",
+            "details": "Buksan: left menu -> MAX Live Brain, Memory & OTA Sync -> My Memory (local sa phone lang, hindi synced via JSON). OTA Live Sync tab -> Sync Now para sa shared news/features.",
+            "adminOnly": False,
+        },
     ]
 
     for tag, title_prefix, url, limit in FEEDS:
