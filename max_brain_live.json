@@ -8,8 +8,8 @@
     "note": "Use Slot #7 Groq or Slot #5 OpenRouter for free daily quota."
   },
   "pricingNote": "7-Day Free Trial, P200 Intro Pass, P100 Referral Bonus.",
-  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 28, 2026 9:47 AM PHT.",
-  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 28, 2026 9:47 AM PHT.",
+  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 28, 2026 8:38 PM PHT.",
+  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 28, 2026 8:38 PM PHT.",
   "latestFeatures": [
     {
       "tag": "Hub 50",
@@ -20,25 +20,37 @@
     {
       "tag": "UI Guide",
       "title": "Personal Memory & OTA Sync Path",
-      "details": "Buksan: left menu -> MAX Live Brain, Memory & OTA Sync -> My Memory (local sa phone lang, hindi synced via JSON). OTA Live Sync tab -> Sync Now para sa shared news/features.",
+      "details": "Iisang menu button: left menu -> 'MAX Live Brain, Memory & OTA Sync'. Tab 1: 'My Memory' (local lang sa phone). Tab 2: 'OTA Live Sync' -> 'Sync Now' (shared news/updates).",
+      "adminOnly": false
+    },
+    {
+      "tag": "TAGLISH RULE",
+      "title": "Smart Taglish & Accuracy",
+      "details": "Think logically first. Use simple, natural Taglish (no deep/literal Tagalog or invented words; no Spanish/Portuguese). Keep proper nouns, code, quotes, and technical terms in English.",
+      "adminOnly": false
+    },
+    {
+      "tag": "NEWS RULE",
+      "title": "Live Brain News Formatting",
+      "details": "Keep English RSS headlines and sources verbatim; huwag literal isalin sa Tagalog. Separate PH NEWS, WORLD NEWS, and PH WATCH with no duplicates. Sabihing galing sa Live Brain cache.",
       "adminOnly": false
     },
     {
       "tag": "PH NEWS",
       "title": "PH Top News (Dec 28, 2026)",
-      "details": "[Dec 28] Eisenkot promises 'firm action' after more violent protests by Netanyahu supporters - The Guardian | [Dec 28] Palace: No dropping cases vs Sara Duterte even with reconciliation - Inquirer.net | [Dec 28] Palace: P8 billion given to scholars, programs in 40,263 barangays - Philstar.com | [Dec 28] Filipino households brace for 2027 after a year of price pressures - The Manila Times | [Dec 28] Elderly woman held for alleged illegal firecracker sale in Batangas - Inquirer.net",
+      "details": "[Dec 28] Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates - CNBC | [Dec 28] Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv - Manila Bulletin | [Dec 28] DOH-13 logs 5 fireworks injuries in Caraga - Philippine News Agency | [Dec 28] Over 477,000 illegal firecrackers seized in intensified crackdown - Inquirer.net | [Dec 28] VP hopes President Marcos will veto flagged items in budget - Philstar.com",
       "adminOnly": false
     },
     {
       "tag": "WORLD NEWS",
       "title": "World Top News (Dec 28, 2026)",
-      "details": "[Dec 28] Will The U.S. Invade Cuba? Here's What We Know About Attack Speculation - Forbes | [Dec 23] Landbank expands access to OFWs; opens nearly 40K GoBayani accounts in 2026 - Philippine News Agency | [Dec 28] Filipinos favor US, Japan, as sea defense partners - The Manila Times | [Dec 27] From Ruin to Republic: South Sudan's Hard-Won Sovereignty and the Unfinished Struggle for Governance - Modern Ghana | [Dec 28] Houthis claim responsibility for attack on Saudi power station - Reuters",
+      "details": "[Dec 28] Oil futures stabilise after spike from US strike on Cuba - Reuters | [Dec 23] Landbank expands access to OFWs; opens nearly 40K GoBayani accounts in 2026 - Philippine News Agency | [Dec 22] Opening new international markets for Filipino products, strengthening diplomatic and strategic partnerships - Philippine Information Agency | [Dec 28] 2nd group of Bulgaria's 35th Antarctic expedition departs from Sofia - Philippine News Agency | [Dec 28] SC Clarifies When Corporations Are Public Figures in Libel Cases; Sets Guidelines in Awarding Moral Damages - Supreme Court of the Philippines",
       "adminOnly": false
     },
     {
       "tag": "PH WATCH",
       "title": "PH Economy, Fuel, Agri & Weather (Dec 28, 2026)",
-      "details": "[Dec 28] Pagasa: Cold, rainy Monday in Luzon as amihan persists - Inquirer.net | [Dec 27] PAGASA: Amihan, easterlies to bring rains over parts of PH - GMA Network | [Dec 26] Philippines now outside of world's top 5 remittance recipients - Philstar.com | [Dec 26] No LPA monitored as northeast monsoon affects parts of Luzon - PAGASA - DZRH",
+      "details": "[Dec 28] Poultry imports on the rise in the Philippines. European poultry industry expert discusses the market outlook - Philstar.com | [Dec 28] Peso hits new record low of P64.3 vs dollar - ABS-CBN | [Dec 28] Peso hits record low of ₱64.30 per dollar on Cuba strike fears - Manila Bulletin | [Dec 28] Peso hits new record low of P64.30 against US dollar - DZRH",
       "adminOnly": false
     }
   ],
