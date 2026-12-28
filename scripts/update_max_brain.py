@@ -147,7 +147,19 @@ def main() -> None:
         {
             "tag": "UI Guide",
             "title": "Personal Memory & OTA Sync Path",
-            "details": "Buksan: left menu -> MAX Live Brain, Memory & OTA Sync -> My Memory (local sa phone lang, hindi synced via JSON). OTA Live Sync tab -> Sync Now para sa shared news/features.",
+            "details": "Iisang menu button: left menu -> 'MAX Live Brain, Memory & OTA Sync'. Tab 1: 'My Memory' (local lang sa phone). Tab 2: 'OTA Live Sync' -> 'Sync Now' (shared news/updates).",
+            "adminOnly": False,
+        },
+        {
+            "tag": "TAGLISH RULE",
+            "title": "Smart Taglish & Accuracy",
+            "details": "Think logically first. Use simple, natural Taglish (no deep/literal Tagalog or invented words; no Spanish/Portuguese). Keep proper nouns, code, quotes, and technical terms in English.",
+            "adminOnly": False,
+        },
+        {
+            "tag": "NEWS RULE",
+            "title": "Live Brain News Formatting",
+            "details": "Keep English RSS headlines and sources verbatim; huwag literal isalin sa Tagalog. Separate PH NEWS, WORLD NEWS, and PH WATCH with no duplicates. Sabihing galing sa Live Brain cache.",
             "adminOnly": False,
         },
     ]
