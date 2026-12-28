@@ -8,8 +8,8 @@
     "note": "Use Slot #7 Groq or Slot #5 OpenRouter for free daily quota."
   },
   "pricingNote": "7-Day Free Trial, P200 Intro Pass, P100 Referral Bonus.",
-  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 28, 2026 4:35 AM PHT.",
-  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 28, 2026 4:35 AM PHT.",
+  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 28, 2026 8:29 AM PHT.",
+  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 28, 2026 8:29 AM PHT.",
   "latestFeatures": [
     {
       "tag": "Hub 50",
@@ -18,21 +18,27 @@
       "adminOnly": false
     },
     {
+      "tag": "UI Guide",
+      "title": "Personal Memory & OTA Sync Path",
+      "details": "Buksan: left menu -> MAX Live Brain, Memory & OTA Sync -> My Memory (local sa phone lang, hindi synced via JSON). OTA Live Sync tab -> Sync Now para sa shared news/features.",
+      "adminOnly": false
+    },
+    {
       "tag": "PH NEWS",
       "title": "PH Top News (Dec 28, 2026)",
-      "details": "[Dec 28] Sotto to limit security to 24 - Philstar.com | [Dec 27] Rice aid reaches 8.4 million families, exceeds gov’t target - Inquirer.net | [Dec 27] Fireworks-related injuries in Western Visayas rise by 50% - Inquirer.net | [Dec 27] PNP warns firecracker sellers, public as New Year revelry nears - Philippine News Agency | [Dec 28] Here Are the Winners at the 52nd Metro Manila Film Festival Gabi Ng Parangal - Metro.Style",
+      "details": "[Dec 28] Palace: No dropping cases vs Sara Duterte even with reconciliation - Inquirer.net | [Dec 27] Barangay scholarship program reaches over half of possible beneficiaries - Inquirer.net | [Dec 28] 85 percent entering New Year with hope - Pulse Asia - Philstar.com | [Dec 28] PNP boosts campaign vs illegal firecrackers as cases of injuries go up - Inquirer.net | [Dec 27] Fireworks-related injuries in Western Visayas rise by 50% - Inquirer.net",
       "adminOnly": false
     },
     {
       "tag": "WORLD NEWS",
       "title": "World Top News (Dec 28, 2026)",
-      "details": "[Dec 28] Survey: Filipinos favor US, Japan, Australia, Canada as maritime partners - Philippine News Agency | [Dec 27] From Ruin to Republic: South Sudan’s Hard-Won Sovereignty and the Unfinished Struggle for Governance - Modern Ghana | [Dec 26] Voting abroad on 26 and 27 December - Студенти побеђују | [Dec 28] Houthis claim responsibility for attack on Saudi power station - Reuters | [Dec 27] Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan - Manila Bulletin",
+      "details": "[Dec 28] Will The U.S. Invade Cuba? Here's What We Know About Attack Speculation - Forbes | [Dec 27] Two women killed by intercepted Houthi missile debris in Riyadh, officials say - BBC | [Dec 27] Survey: Filipinos favor US, Japan, Australia, Canada as maritime partners - Philippine News Agency | [Dec 27] From Ruin to Republic: South Sudan's Hard-Won Sovereignty and the Unfinished Struggle for Governance - Modern Ghana | [Dec 27] Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan - Manila Bulletin",
       "adminOnly": false
     },
     {
       "tag": "PH WATCH",
       "title": "PH Economy, Fuel, Agri & Weather (Dec 28, 2026)",
-      "details": "[Dec 27] DEX to PHP: Dex Price in Philippine Peso - Coingecko",
+      "details": "[Dec 28] Philippine stocks may extend Santa rally - Inquirer.net | [Dec 27] PAGASA: Amihan, easterlies to bring rains over parts of PH - GMA Network | [Dec 26] Philippines now outside of world's top 5 remittance recipients - Philstar.com | [Dec 26] No LPA monitored as northeast monsoon affects parts of Luzon - PAGASA - DZRH",
       "adminOnly": false
     }
   ],
