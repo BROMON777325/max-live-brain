@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "brainVersion": "v6.4 (OTA Live Brain)",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-29",
   "recommendedModels": {
     "groqPrimary": "openai/gpt-oss-20b",
     "openRouterDefault": "openrouter/free",
     "note": "Use Slot #7 Groq or Slot #5 OpenRouter for free daily quota."
   },
   "pricingNote": "7-Day Free Trial, P200 Intro Pass, P100 Referral Bonus.",
-  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 28, 2026 8:38 PM PHT.",
-  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 28, 2026 8:38 PM PHT.",
+  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 29, 2026 8:20 AM PHT.",
+  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 29, 2026 8:20 AM PHT.",
   "latestFeatures": [
     {
       "tag": "Hub 50",
@@ -37,20 +37,20 @@
     },
     {
       "tag": "PH NEWS",
-      "title": "PH Top News (Dec 28, 2026)",
-      "details": "[Dec 28] Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates - CNBC | [Dec 28] Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv - Manila Bulletin | [Dec 28] DOH-13 logs 5 fireworks injuries in Caraga - Philippine News Agency | [Dec 28] Over 477,000 illegal firecrackers seized in intensified crackdown - Inquirer.net | [Dec 28] VP hopes President Marcos will veto flagged items in budget - Philstar.com",
+      "title": "PH Top News (Dec 29, 2026)",
+      "details": "[Dec 28] 12 fireworks - related injuries logged in Bicol region - Inquirer.net | [Dec 29] Sara ally eyes quo warranto petition vs Sotto - Philstar.com | [Dec 29] More Pinoys say life worsened in 2026 - SWS - Philstar.com | [Dec 28] CBCP head to Filipinos: Be inspired by Mary; work for justice, peace - Inquirer.net | [Dec 28] 'Mamalasin sa 2027?': NBI eyes sedition, terror raps vs vloggers behind PBBM health disinformation - Manila Bulletin",
       "adminOnly": false
     },
     {
       "tag": "WORLD NEWS",
-      "title": "World Top News (Dec 28, 2026)",
-      "details": "[Dec 28] Oil futures stabilise after spike from US strike on Cuba - Reuters | [Dec 23] Landbank expands access to OFWs; opens nearly 40K GoBayani accounts in 2026 - Philippine News Agency | [Dec 22] Opening new international markets for Filipino products, strengthening diplomatic and strategic partnerships - Philippine Information Agency | [Dec 28] 2nd group of Bulgaria's 35th Antarctic expedition departs from Sofia - Philippine News Agency | [Dec 28] SC Clarifies When Corporations Are Public Figures in Libel Cases; Sets Guidelines in Awarding Moral Damages - Supreme Court of the Philippines",
+      "title": "World Top News (Dec 29, 2026)",
+      "details": "[Dec 29] Macron and UN say US strikes on Cuba violated international law - BBC | [Dec 28] New York prepares to welcome the New Year | Photos | GMA News Online - GMA Network | [Dec 28] The future of AI should not be decided by tech giants alone - China Daily | [Dec 23] Landbank expands access to OFWs; opens nearly 40K GoBayani accounts in 2026 - Philippine News Agency | [Dec 28] SC Clarifies When Corporations Are Public Figures in Libel Cases; Sets Guidelines in Awarding Moral Damages - Supreme Court of the Philippines",
       "adminOnly": false
     },
     {
       "tag": "PH WATCH",
-      "title": "PH Economy, Fuel, Agri & Weather (Dec 28, 2026)",
-      "details": "[Dec 28] Poultry imports on the rise in the Philippines. European poultry industry expert discusses the market outlook - Philstar.com | [Dec 28] Peso hits new record low of P64.3 vs dollar - ABS-CBN | [Dec 28] Peso hits record low of ₱64.30 per dollar on Cuba strike fears - Manila Bulletin | [Dec 28] Peso hits new record low of P64.30 against US dollar - DZRH",
+      "title": "PH Economy, Fuel, Agri & Weather (Dec 29, 2026)",
+      "details": "[Dec 28] PSEi rises further; peso sinks to record low vs US dollar - Philippine News Agency | [Dec 28] Poultry imports on the rise in the Philippines. European poultry industry expert discusses the market outlook - Philstar.com | [Dec 29] Peso sinks to fresh record low as Cuba strike rattles markets - Inquirer.net | [Dec 28] Peso hits new record low of P64.30 against US dollar - DZRH",
       "adminOnly": false
     }
   ],
