@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "brainVersion": "v6.4 (OTA Live Brain)",
-  "updatedDate": "2026-12-29",
+  "updatedDate": "2026-12-30",
   "recommendedModels": {
     "groqPrimary": "openai/gpt-oss-20b",
     "openRouterDefault": "openrouter/free",
     "note": "Use Slot #7 Groq or Slot #5 OpenRouter for free daily quota."
   },
   "pricingNote": "7-Day Free Trial, P200 Intro Pass, P100 Referral Bonus.",
-  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 29, 2026 7:49 PM PHT.",
-  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 29, 2026 7:49 PM PHT.",
+  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 30, 2026 5:57 AM PHT.",
+  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 30, 2026 5:57 AM PHT.",
   "latestFeatures": [
     {
       "tag": "Hub 50",
@@ -37,20 +37,20 @@
     },
     {
       "tag": "PH NEWS",
-      "title": "PH Top News (Dec 29, 2026)",
-      "details": "[Dec 29] CIDG files rap vs frat members, UP execs over alleged hazing death - Inquirer.net | [Dec 29] Trump claims 'we're not finished' after Cuba strikes; UN security council to hold emergency talks - live - The Guardian | [Dec 29] DOH-Soccsksargen logs 22 firecracker-related injuries - Philippine News Agency | [Dec 29] DOJ to appeal murder, terrorism financing acquittals on Teves - Philstar.com | [Dec 29] DPWH chief orders probe of officials over questionable project photos - Inquirer.net",
+      "title": "PH Top News (Dec 30, 2026)",
+      "details": "[Dec 30] Benitez pushes for digital SALN filing, AI-assisted wealth checks for gov't officials - Manila Bulletin | [Dec 29] Illegal firecrackers linked to 57% of fireworks injuries - DOH - Inquirer.net | [Dec 30] ​PH fishing vessels accused of spying - The Manila Times | [Dec 29] PNP urges use of safer alternatives to firecrackers in welcoming 2027 - Philippine News Agency | [Dec 30] OCD prepares for possible Kanlaon eruption - Philstar.com",
       "adminOnly": false
     },
     {
       "tag": "WORLD NEWS",
-      "title": "World Top News (Dec 29, 2026)",
-      "details": "[Dec 29] What does the US stand to gain from attacking Cuba? - Al Jazeera | [Dec 29] Yearender: Peaceful 49th ASEAN Summit a feather in PNP's cap - Philippine News Agency | [Dec 28] New York prepares to welcome the New Year | Photos | GMA News Online - GMA Network | [Dec 29] Philippines 13th largest source of new immigrants to 38 wealthy countries - Philstar.com | [Dec 28] The future of AI should not be decided by tech giants alone - China Daily",
+      "title": "World Top News (Dec 30, 2026)",
+      "details": "[Dec 29] Five key takeaways from Donald Trump's speech about the US strikes in Cuba - Al Jazeera | [Dec 30] Corruption and AI - Daily Tribune | [Dec 30] Yearender: Peaceful 49th ASEAN Summit a feather in PNP's cap - Philippine News Agency | [Dec 29] Castro defends Europe trip amid criticism - Daily Tribune | [Dec 28] New York prepares to welcome the New Year | Photos | GMA News Online - GMA Network",
       "adminOnly": false
     },
     {
       "tag": "PH WATCH",
-      "title": "PH Economy, Fuel, Agri & Weather (Dec 29, 2026)",
-      "details": "[Dec 29] PSEi ends 2026 up, peso finishes sideways - Philippine News Agency | [Dec 29] Peso sinks to new low vs US dollar - Metrobank Wealth Insights | [Dec 29] Peso hits new record low of P64.3 vs dollar - ABS-CBN | [Dec 29] Philippine markets wrap 2026: Stocks climb, peso hits record low - Manila Bulletin",
+      "title": "PH Economy, Fuel, Agri & Weather (Dec 30, 2026)",
+      "details": "[Dec 29] PSEi ends 2026 up, peso finishes sideways - Philippine News Agency | [Dec 30] Peso is Asia's second-worst performer, ends 2026 at 64.28:$1 - Philstar.com | [Dec 30] Peso touches record low in Tuesday intraday trade - ABS-CBN | [Dec 29] Philippine peso hit by 36 record lows in 2026 - GMA Network",
       "adminOnly": false
     }
   ],
