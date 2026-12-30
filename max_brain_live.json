@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "brainVersion": "v6.4 (OTA Live Brain)",
-  "updatedDate": "2026-12-30",
+  "updatedDate": "2026-12-31",
   "recommendedModels": {
     "groqPrimary": "openai/gpt-oss-20b",
     "openRouterDefault": "openrouter/free",
     "note": "Use Slot #7 Groq or Slot #5 OpenRouter for free daily quota."
   },
   "pricingNote": "7-Day Free Trial, P200 Intro Pass, P100 Referral Bonus.",
-  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 30, 2026 7:25 PM PHT.",
-  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 30, 2026 7:25 PM PHT.",
+  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 31, 2026 5:43 AM PHT.",
+  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 31, 2026 5:43 AM PHT.",
   "latestFeatures": [
     {
       "tag": "Hub 50",
@@ -37,20 +37,20 @@
     },
     {
       "tag": "PH NEWS",
-      "title": "PH Top News (Dec 30, 2026)",
-      "details": "[Dec 30] Upsilon welcomes CIDG referral to DOJ, seeks 2nd autopsy - Philippine News Agency | [Dec 30] PRO-7 destroys confiscated illegal firecrackers ahead of 2027 New Year - Cebu Daily News | [Dec 30] Gatchalian renews push for firecracker ban amid rising holiday injuries - The Manila Times | [Dec 30] 986 Tarlac farmers get DA's fuel aid - Philippine News Agency | [Dec 29] Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure - CNN",
+      "title": "PH Top News (Dec 31, 2026)",
+      "details": "[Dec 31] Two trials, youth with guns, AI - Philstar.com | [Dec 31] Upsilon welcomes CIDG referral to DOJ, seeks 2nd autopsy - Philippine News Agency | [Dec 30] Calabarzon police destroy P1.3 million illegal firecrackers - Inquirer.net | [Dec 30] Supreme Court acquits Pangasinan broadcaster of libel over criticism of governor - Philstar.com | [Dec 30] 61% of fireworks victims are minors - DOH - The Manila Times",
       "adminOnly": false
     },
     {
       "tag": "WORLD NEWS",
-      "title": "World Top News (Dec 30, 2026)",
-      "details": "[Dec 30] US isolated as UN security council members condemn attack on Cuba - The Guardian | [Dec 30] AI agents could be tasked with running disinformation drives, experts warn - The Guardian | [Dec 30] Yearender: Peaceful 49th ASEAN Summit a feather in PNP's cap - Philippine News Agency | [Dec 25] Editor's Choice: News that shook Asia in 2026 - Nikkei Asia | [Dec 30] Times Square gets early taste of New Year's Eve with help from Ryan Seacrest, Rita Ora - ABC7 Los Angeles",
+      "title": "World Top News (Dec 31, 2026)",
+      "details": "[Dec 31] 'I didn't want to join a war': claims of trafficking as Russian military enlists record numbers of foreign fighters - The Guardian | [Dec 28] DFA seeks withdrawal of Filipinos on Russian frontlines - Philippine News Agency | [Dec 30] France, UK make rare break with NATO-ally US over Cuba strikes at UN - Reuters | [Dec 30] Confetti fills Times Square ahead of New Year's Eve - Yahoo | [Dec 31] Cash For Houses Pro Releases Five Free Guides for Tampa Homeowners Facing a Difficult Sale - The Manila Times",
       "adminOnly": false
     },
     {
       "tag": "PH WATCH",
-      "title": "PH Economy, Fuel, Agri & Weather (Dec 30, 2026)",
-      "details": "[Dec 30] PSEi rises further; peso sinks to record low vs US dollar - Philippine News Agency | [Dec 30] Peso touches record low in Tuesday intraday trade - ABS-CBN | [Dec 30] Warm, humid Wednesday as amihan moves away from PH - Pagasa - Inquirer.net | [Dec 29] Peso sinks to new low vs US dollar - Metrobank Wealth Insights",
+      "title": "PH Economy, Fuel, Agri & Weather (Dec 31, 2026)",
+      "details": "[Dec 30] PSEi rises further; peso sinks to record low vs US dollar - Philippine News Agency | [Dec 30] PSEi ends 2026 up, peso finishes sideways - Philippine News Agency | [Dec 29] Philippine peso hit by 36 record lows in 2026 - GMA Network | [Dec 29] Peso sinks to new low vs US dollar - Metrobank Wealth Insights",
       "adminOnly": false
     }
   ],
