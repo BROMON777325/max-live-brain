@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "brainVersion": "v6.4 (OTA Live Brain)",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "recommendedModels": {
     "groqPrimary": "openai/gpt-oss-20b",
     "openRouterDefault": "openrouter/free",
     "note": "Use Slot #7 Groq or Slot #5 OpenRouter for free daily quota."
   },
   "pricingNote": "7-Day Free Trial, P200 Intro Pass, P100 Referral Bonus.",
-  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 31, 2026 7:43 PM PHT.",
-  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 31, 2026 7:43 PM PHT.",
+  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Jan 1, 2027 5:38 AM PHT.",
+  "announcementAdmin": "Admin 49 Build Active. Live News updated: Jan 1, 2027 5:38 AM PHT.",
   "latestFeatures": [
     {
       "tag": "Hub 50",
@@ -37,20 +37,20 @@
     },
     {
       "tag": "PH NEWS",
-      "title": "PH Top News (Dec 31, 2026)",
-      "details": "[Dec 31] 'No independent plans': Sotto vows not to burden Marcos admin - Philstar.com | [Dec 31] Pope Leo, Philippine Church: A look back at 2026 - Philstar.com | [Dec 31] Palace: Marcos carefully, comprehensively reviewing 2027 budget - Inquirer.net | [Dec 31] Marine toxins detected in Romblon turtles; cause of deaths still unclear - Philippine News Agency | [Dec 31] DOH warns parents as kids account for 61% of firecracker injuries - Inquirer.net",
+      "title": "PH Top News (Jan 1, 2027)",
+      "details": "[Dec 31] DOH warns parents as kids account for 61% of firecracker injuries - Inquirer.net | [Dec 31] Two trials, youth with guns, AI - Philstar.com | [Jan 1] Marcos calls for unity, compassion as Filipinos welcome 2027 - Inquirer.net | [Dec 31] PNP all set to secure New Year's revelry; 61K cops deployed nationwide - Manila Bulletin | [Dec 31] Marine toxins detected in Romblon turtles; cause of deaths still unclear - Philippine News Agency",
       "adminOnly": false
     },
     {
       "tag": "WORLD NEWS",
-      "title": "World Top News (Dec 31, 2026)",
-      "details": "[Dec 31] Yearender: DMW expands OFW protection, services, labor diplomacy in 2026 - Philippine News Agency | [Dec 31] US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters | [Dec 31] Robust demand fuels MSME banner year in Negros Occidental - Philippine News Agency | [Dec 31] New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters | [Dec 31] Pope Leo urges US and Cuba to open 'sincere dialogue' after Havana strike - The Guardian",
+      "title": "World Top News (Jan 1, 2027)",
+      "details": "[Jan 1] US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters | [Dec 31] Times Square ahead of the New Year's Eve celebrations | Photos | GMA News Online - GMA Network | [Jan 1] Takaichi's reelection bid tested by inflation, local elections, scandals - Nikkei Asia | [Dec 31] Yearender: DMW expands OFW protection, services, labor diplomacy in 2026 - Philippine News Agency | [Dec 31] Robust demand fuels MSME banner year in Negros Occidental - Philippine News Agency",
       "adminOnly": false
     },
     {
       "tag": "PH WATCH",
-      "title": "PH Economy, Fuel, Agri & Weather (Dec 31, 2026)",
-      "details": "[Dec 31] PSEi rises further; peso sinks to record low vs US dollar - Philippine News Agency | [Dec 31] The Philippines has barred poultry from Germany and California over H5N1 bird flu - astig.ph | [Dec 31] Philippine bans poultry imports from Germany, California - Philstar.com | [Dec 31] Fair weather expected across most of PH on New Year's Eve - Pagasa - Inquirer.net",
+      "title": "PH Economy, Fuel, Agri & Weather (Jan 1, 2027)",
+      "details": "[Dec 31] Philippines slows while prices climb: Davao families stretch every peso - Davao Today | [Dec 31] The Philippines has barred poultry from Germany and California over H5N1 bird flu - astig.ph | [Dec 30] 986 Tarlac farmers get DA's fuel aid - Philippine News Agency | [Dec 31] Philippine bans poultry imports from Germany, California - Philstar.com",
       "adminOnly": false
     }
   ],
