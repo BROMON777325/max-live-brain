@@ -8,8 +8,8 @@
     "note": "Use Slot #7 Groq or Slot #5 OpenRouter for free daily quota."
   },
   "pricingNote": "7-Day Free Trial, P200 Intro Pass, P100 Referral Bonus.",
-  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 31, 2026 5:43 AM PHT.",
-  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 31, 2026 5:43 AM PHT.",
+  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Dec 31, 2026 10:00 AM PHT.",
+  "announcementAdmin": "Admin 49 Build Active. Live News updated: Dec 31, 2026 10:00 AM PHT.",
   "latestFeatures": [
     {
       "tag": "Hub 50",
@@ -38,19 +38,19 @@
     {
       "tag": "PH NEWS",
       "title": "PH Top News (Dec 31, 2026)",
-      "details": "[Dec 31] Two trials, youth with guns, AI - Philstar.com | [Dec 31] Upsilon welcomes CIDG referral to DOJ, seeks 2nd autopsy - Philippine News Agency | [Dec 30] Calabarzon police destroy P1.3 million illegal firecrackers - Inquirer.net | [Dec 30] Supreme Court acquits Pangasinan broadcaster of libel over criticism of governor - Philstar.com | [Dec 30] 61% of fireworks victims are minors - DOH - The Manila Times",
+      "details": "[Dec 31] Two trials, youth with guns, AI - Philstar.com | [Dec 31] Cuban president vows never to surrender as world leaders condemn Trump's airstrikes - The Guardian | [Dec 31] Could 2026 go down as the worst year for Philippine energy sector? - Manila Bulletin | [Dec 30] Calabarzon police destroy P1.3 million illegal firecrackers - Inquirer.net | [Dec 30] 61% of fireworks victims are minors - DOH - The Manila Times",
       "adminOnly": false
     },
     {
       "tag": "WORLD NEWS",
       "title": "World Top News (Dec 31, 2026)",
-      "details": "[Dec 31] 'I didn't want to join a war': claims of trafficking as Russian military enlists record numbers of foreign fighters - The Guardian | [Dec 28] DFA seeks withdrawal of Filipinos on Russian frontlines - Philippine News Agency | [Dec 30] France, UK make rare break with NATO-ally US over Cuba strikes at UN - Reuters | [Dec 30] Confetti fills Times Square ahead of New Year's Eve - Yahoo | [Dec 31] Cash For Houses Pro Releases Five Free Guides for Tampa Homeowners Facing a Difficult Sale - The Manila Times",
+      "details": "[Dec 31] Cuban president vows never to surrender as world leaders condemn Trump's airstrikes - The Guardian | [Dec 30] Confetti fills Times Square ahead of New Year's Eve - Yahoo News Singapore | [Dec 28] Asia's year in review: Who had it best - and who had it worst - in 2026 - CNBC | [Dec 30] Yearender: Peaceful 49th ASEAN Summit a feather in PNP's cap - Philippine News Agency | [Dec 31] AELO Swiss Academy Introduces AMRIS Mentored Program - The Manila Times",
       "adminOnly": false
     },
     {
       "tag": "PH WATCH",
       "title": "PH Economy, Fuel, Agri & Weather (Dec 31, 2026)",
-      "details": "[Dec 30] PSEi rises further; peso sinks to record low vs US dollar - Philippine News Agency | [Dec 30] PSEi ends 2026 up, peso finishes sideways - Philippine News Agency | [Dec 29] Philippine peso hit by 36 record lows in 2026 - GMA Network | [Dec 29] Peso sinks to new low vs US dollar - Metrobank Wealth Insights",
+      "details": "[Dec 30] PSEi ends 2026 up, peso finishes sideways - Philippine News Agency | [Dec 29] Philippine peso hit by 36 record lows in 2026 - GMA Network | [Dec 29] Peso sinks to new low vs US dollar - Metrobank Wealth Insights | [Dec 30] Peso is Asia's second-worst performer, ends 2026 at 64.28:$1 - Philstar.com",
       "adminOnly": false
     }
   ],
