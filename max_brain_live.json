@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "brainVersion": "v6.4 (OTA Live Brain)",
-  "updatedDate": "2027-01-01",
+  "updatedDate": "2027-01-02",
   "recommendedModels": {
     "groqPrimary": "openai/gpt-oss-20b",
     "openRouterDefault": "openrouter/free",
     "note": "Use Slot #7 Groq or Slot #5 OpenRouter for free daily quota."
   },
   "pricingNote": "7-Day Free Trial, P200 Intro Pass, P100 Referral Bonus.",
-  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Jan 1, 2027 7:57 PM PHT.",
-  "announcementAdmin": "Admin 49 Build Active. Live News updated: Jan 1, 2027 7:57 PM PHT.",
+  "announcementBuyer": "Hub 50 MAX Rider Co-Pilot is now live! Live News updated: Jan 2, 2027 5:52 AM PHT.",
+  "announcementAdmin": "Admin 49 Build Active. Live News updated: Jan 2, 2027 5:52 AM PHT.",
   "latestFeatures": [
     {
       "tag": "Hub 50",
@@ -37,20 +37,20 @@
     },
     {
       "tag": "PH NEWS",
-      "title": "PH Top News (Jan 1, 2027)",
-      "details": "[Jan 1] DOH-NIR records 19 firecracker injuries on New Year's Eve - Philippine News Agency | [Jan 1] Poor air quality logged in 18 areas in NCR after New Year's eve - Inquirer.net | [Jan 1] Marcos calls for compassion, renewed commitment in New Year message - Philstar.com | [Jan 1] Cloudy New Year with rain showers expected - Pagasa - Inquirer.net | [Jan 1] Mixed oil price movement seen on 1st week of 2027 - Philippine News Agency",
+      "title": "PH Top News (Jan 2, 2027)",
+      "details": "[Jan 2] Pope at New Year's Mass: 'Winds of change deepen our desire for peace and freedom' - BusinessMirror | [Jan 1] DA hikes imported rice tariff to 20% - Philippine News Agency | [Jan 2] Rebuilding confidence, restoring economic growth - Manila Bulletin | [Jan 2] Air quality hits emergency levels on New Year - Philstar.com | [Jan 2] 3 New Year babies delivered at Manila's Fabella hospital - Philstar.com",
       "adminOnly": false
     },
     {
       "tag": "WORLD NEWS",
-      "title": "World Top News (Jan 1, 2027)",
-      "details": "[Dec 31] Yearender: DMW expands OFW protection, services, labor diplomacy in 2026 - Philippine News Agency | [Jan 1] US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters | [Jan 1] World welcomes new year with spectacular firework displays - follow live - BBC | [Jan 1] Photo: Times Square New Years Eve Celebration in New York City - NYP20270101938 - UPI.com | [Jan 1] Isabela farmer returns found P139k cash - Daily Tribune",
+      "title": "World Top News (Jan 2, 2027)",
+      "details": "[Jan 2] Earth keeps warming as climate risks grow - The Manila Times | [Dec 31] 'I just want it to end': Cubans reflect on the US strikes in Havana - Al Jazeera | [Dec 31] Yearender: DMW expands OFW protection, services, labor diplomacy in 2026 - Philippine News Agency | [Jan 2] Next stop, Itbayat - Daily Tribune | [Jan 1] In pictures: World rings in new year with spectacular celebrations - BBC",
       "adminOnly": false
     },
     {
       "tag": "PH WATCH",
-      "title": "PH Economy, Fuel, Agri & Weather (Jan 1, 2027)",
-      "details": "[Jan 1] Philippines fuel prices to diverge in 2027's first week: gasoline up, diesel down - BigGo Finance | [Jan 1] BSP data show peso weakened vs 18 of 19 currencies in 2026 - Inquirer.net | [Jan 1] Nestlé Philippines holds prices steady through mid-May despite fuel costs - Manila Standard | [Jan 1] Philippines Fuel Prices: Gasoline Up, Diesel Down - thechronicle.com.ph",
+      "title": "PH Economy, Fuel, Agri & Weather (Jan 2, 2027)",
+      "details": "[Jan 1] Philippines fuel prices to diverge in 2027's first week: gasoline up, diesel down - BigGo Finance | [Jan 2] Philippines urges ASEAN to speed up shared fuel emergency protocol - Manila Standard | [Jan 2] Rollback for diesel, P2 hike for gasoline expected Jan. 5 - Inquirer.net | [Jan 1] AirAsia in the Philippines: the government suspends 235 redundancies and averts a pilots' strike, against the backdrop of the fuel crisis - Air Journal",
       "adminOnly": false
     }
   ],
